@@ -16,7 +16,7 @@ A curved walnut bookmark featuring CNC-engraved lettering and a decorative roset
 - CNC machine: Stepcraft D.840 V2 with Performance Kit
 - Finish: Renuwell Holz-Butter
 
-See the [`walnut-bookmark`](walnut-bookmark/) project for design files and details.
+See the [`bookmark`](bookmark/) project for design files and details.
 
 ## Licence
 

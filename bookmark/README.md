@@ -2,7 +2,7 @@
 
 ![Walnut bookmark engraved with "Just Keep Reading"](preview.webp)
 
-A handmade walnut bookmark featuring CNC-engraved lettering and a decorative rosette.
+A walnut bookmark featuring CNC-engraved lettering and a decorative rosette.
 
 The design combines digital drawing and CNC machining with traditional woodworking techniques to create a small, functional object.
 
